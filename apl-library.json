@@ -3,7 +3,7 @@
  "package": "versioningit",
  "version": "1.0.0",
  "title": "مكتبة versioningit للغة APL",
- "description": "مكتبة versioningit للغة APL. كلمات عربية للغة APL تلف حزمة versioningit.",
+ "description": "اشتقاق إصدار الحزمة من git بأسماء عربية: الوسوم والإعداد.",
  "entry": "versioningit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
